@@ -13,7 +13,7 @@
     ".": "./src/public.ts"
   },
   "types": "./src/public.ts",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "dev": "bun bin/btk.ts",
     "test": "bun test",
